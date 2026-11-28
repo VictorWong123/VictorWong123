@@ -7,6 +7,7 @@ Currently learning about inference and AI tools. Currently looking for summer in
 Feel free to reach out to talk about life, opportunities, or anything else:  
 
 LinkedIn https://www.linkedin.com/in/victorw12
+
 Email: victorwong315@gmail.com
 
 Fun facts: I like chess and like to work out.
